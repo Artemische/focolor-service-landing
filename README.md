@@ -1,70 +1,43 @@
-# Getting Started with Create React App
+# React Landing — BMW & MINI Repair Station (Dark UI)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## https://www.focolor-service.by/
 
-## Available Scripts
+Modern, responsive landing page built with React for a BMW & MINI repair station. Dark, elegant UI with subtle animations and mobile-first layout. SEO-friendly copy and meta examples included. Preview section shows screenshots / demo instructions.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## Project Summary
+A single-page React landing focused on conversions:
+- Target audience: BMW & MINI owners looking for diagnostics, repairs, maintenance and genuine parts.
+- Tone: professional, trustworthy, concise.
+- Visual: cool dark theme, high-contrast accents, micro-animations, large hero, clear CTAs.
+- Mobile: touch-first layout, fast-loading assets, accessible tap targets.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Key Features
+- Dark, minimal and premium design
+- Animated hero and scroll micro-interactions (Framer Motion or Lottie)
+- Responsive, mobile-first layout (Tailwind CSS or CSS Modules)
+- SEO-ready structure and metadata
+- Preview/hero screenshots and demo section
+- Fast performance (image optimization, lazy loading)
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Preview / Demo
+- https://www.focolor-service.by/
 
-### `npm run build`
+![Desktop preview](/public/preview.png "Landing preview — desktop")
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Quick Start
+1. Clone repo
+2. Install: npm install
+3. Start dev: npm start
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Suggested folders:
+- src/components — Hero, Services, Testimonials, Footer
+- src/styles — theme, variables, tailwind config
+- public/assets/previews — screenshot & demo assets

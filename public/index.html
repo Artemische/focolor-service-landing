@@ -1,33 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <title>Focolor Service — Focolor Service — автосервис BMW и MINI в Минске</title>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="description" content="Автосервис по обслуживанию и ремонту автомобилей BMW & MINI в Минске" />
+    <meta name="keywords" content="автосервис Минск, ремонт BMW, ремонт MINI, СТО Минск, ремонт бмв Минск, сто бмв Минск" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Focolor Service — автосервис BMW и MINI" />
+    <meta property="og:description" content="Автосервис по обслуживанию и ремонту автомобилей BMW & MINI в Минске. Сервис с гарантией и вниманием к деталям." />
+    <meta property="og:url" content="https://www.focolor-service.by/" />
+    <meta property="og:image" content="%PUBLIC_URL%/img/car.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://www.focolor-service.by/" />
+    <link rel="icon" href="%PUBLIC_URL%/fav.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Web site created using create-react-app"
-    />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "AutoRepair",
+        "name": "Focolor Service",
+        "description": "Автосервис по обслуживанию и ремонту автомобилей BMW и MINI в Минске. Сервис с гарантией и вниманием к деталям.",
+        "image": "https://www.focolor-service.by/img/car.png",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Кальварийская 33/13",
+          "addressLocality": "Минск",
+          "addressRegion": "Минская область",
+          "postalCode": "220073",
+          "addressCountry": "BY"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 53.907191,
+          "longitude": 27.513385
+        },
+        "url": "https://www.focolor-service.by/",
+        "telephone": "+375 (29) 152-43-79",
+        "openingHours": [
+          "Mo-Fr 09:00-19:00"
+        ],
+        "priceRange": "$$",
+        "sameAs": [
+          "https://instagram.com/focolorservice",
+          "https://yandex.by/maps/org/fokolor_servis/188536940237/?ll=27.513412%2C53.907206&z=17.03"
+        ]
+      }
+      </script>
+
     <!--
       manifest.json provides metadata used when your web app is installed on a
       user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
     -->
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16632336390">
+    </script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>React App</title>
+      gtag('config', 'AW-16632336390');
+    </script>
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript" >
+      (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+      (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+      ym(97748007, "init", {
+          clickmap:true,
+          trackLinks:true,
+          accurateTrackBounce:true
+      });
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/97748007" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="preload-overlay">
+      <style>
+        #preload-overlay {
+          position: fixed;
+          inset: 0;
+          background: #000;
+          z-index: 9999;
+          transition: opacity 0.5s ease;
+        }
+        #preload-overlay.hidden {
+          opacity: 0;
+          pointer-events: none;
+        }
+      </style>
+    </div>
     <div id="root"></div>
     <!--
       This HTML file is a template.
@@ -39,5 +108,15 @@
       To begin the development, run `npm start` or `yarn start`.
       To create a production bundle, use `npm run build` or `yarn build`.
     -->
+    <script>
+      // Когда React загрузится — убираем затемнение
+      window.addEventListener('DOMContentLoaded', () => {
+        const overlay = document.getElementById('preload-overlay');
+        if (overlay) {
+          requestAnimationFrame(() => overlay.classList.add('hidden'));
+          setTimeout(() => overlay.remove(), 600);
+        }
+      });
+    </script>
   </body>
 </html>

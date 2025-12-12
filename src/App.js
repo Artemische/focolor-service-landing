@@ -1,24 +1,57 @@
-import logo from './logo.svg';
-import './App.css';
+import Header from "./components/header/header";
+import MainSection from "./components/main/main";
+import Statistic from "./components/statistic/statistic";
+import Services from "./components/services/services";
+import HowToInfo from "./components/howToInfo/howToInfo";
+import Appointment from "./components/appointment/appointment";
+import Footer from "./components/footer/footer";
+import { OrbitProgress } from "react-loading-indicators";
+import { useState, useEffect } from "react";
 
 function App() {
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const handleImagesLoad = () => {
+      const images = document.querySelectorAll('img');
+      let loadedCount = 0;
+
+      images.forEach((image) => {
+        if (image.complete) {
+          loadedCount += 1;
+        } else {
+          image.addEventListener('load', () => {
+            loadedCount += 1;
+            if (loadedCount === images.length) {
+              setLoading(false);
+            }
+          });
+        }
+      });
+
+      if (loadedCount === images.length) {
+        setLoading(false);
+      }
+    };
+
+    handleImagesLoad();
+  }, []);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Header />
+      <main>
+        <div className="loader" style={{display: loading ? 'flex' : 'none'}}>
+          <OrbitProgress variant="disc" size="medium" text="" textColor="" />
+        </div>
+        <MainSection />
+        <Statistic />
+        <Services />
+        <HowToInfo />
+        <Appointment />
+      </main>
+      <Footer />
+    </>
   );
 }
 
